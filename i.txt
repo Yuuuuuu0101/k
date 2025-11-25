@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>早安</title>
+</head>
+<body>
+
+<h1>早安</h1>
+<p>早安</p>
+
+</body>
+</html>
